@@ -1,0 +1,20 @@
+{
+  "name": "client_signals",
+  "package": "client-signals",
+  "version": "1.0.0",
+  "title": "مكتبة client_signals — مكتبة client_signals للغة APL للغة APL",
+  "description": "مكتبة client_signals للغة APL. كلمات عربية للغة APL تلف حزمة client_signals.",
+  "entry": "client_signals_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "client-signals"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "client_signals"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-client_signals"
+}
